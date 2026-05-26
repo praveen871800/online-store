@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ELECTRONICS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: black;   /* BG BLACK */
+            color: white;              /* TEXT COLOR */
+        }
+
+        header {
+            background-color: green;   /* HEADER GREEN */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 80px;
+            height: auto;
+        }
+
+        nav {
+            background-color: #064d06;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .marquee {
+            background-color: #111;
+            padding: 10px;
+            color: #00ff00;
+            font-weight: bold;
+        }
+
+        /* BIG SEARCH BAR */
+        #searchInput {
+            width: 60%;
+            padding: 15px;
+            font-size: 20px;
+            border-radius: 8px;
+            border: none;
+            margin: 20px 0;
+        }
+
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background: #1a1a1a;
+            padding: 15px;
+            width: 220px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,255,0,0.3);
+        }
+
+        .product h3 {
+            color: #00ff00;
+        }
+
+        .price {
+            color: #ffd700;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #00cc00;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="ELECTRONICS.webp" alt="ELECTRONICS Logo">
+        <h1>ELECTRONICS</h1>
+    </div>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="marquee">
+    <marquee>🔥 SALE IS LIVE 🔥</marquee>
+</div>
+
+<center>
+    <input type="text" id="searchInput" placeholder="Search products...">
+</center>
+
+<div class="content">
+    <h2 style="color:#00ff00;">Our Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="samsung-galaxy.jpg" width="200" height="200">
+            <h3>REALME T3 PRO</h3>
+            <p class="price">₹15,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Dell.jpg" width="200" height="200">
+            <h3>LAPTOP</h3>
+            <p class="price">₹55,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Head.jpg" width="200" height="200">
+            <h3>HEADPHONES</h3>
+            <p class="price">₹1,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="TV.jpg" width="200" height="200">
+            <h3>SMART TV</h3>
+            <p class="price">₹32,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="PROJECT.jpg" width="200" height="200">
+            <h3>PROJECTOR</h3>
+            <p class="price">₹15,999</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
